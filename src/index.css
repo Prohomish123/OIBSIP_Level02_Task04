@@ -1,0 +1,109 @@
+/* Reset & basics */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Theme variables */
+:root {
+  --bg: #f9f9f9;
+  --text: #222;
+  --accent: #0077ff;
+  --input-bg: #fff;
+  --input-border: #ccc;
+  --button-bg: #0077ff;
+  --button-text: #fff;
+  --button-hover-bg: #005fcc;
+}
+
+[data-theme="dark"] {
+  --bg: #121212;
+  --text: #eee;
+  --accent: #3399ff;
+  --input-bg: #222;
+  --input-border: #555;
+  --button-bg: #3399ff;
+  --button-text: #121212;
+  --button-hover-bg: #0066cc;
+}
+
+/* Layout */
+.app {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.auth-container,
+.secure-container,
+.home-container {
+  background: var(--input-bg);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  margin: 0.5rem 0 1rem;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--input-bg);
+  color: var(--text);
+}
+
+button {
+  width: 100%;
+  padding: 0.7rem;
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: var(--button-hover-bg);
+}
+
+.message {
+  color: #d00;
+  margin-bottom: 1rem;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  user-select: none;
+  padding: 0;
+  line-height: 1;
+}
